@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #fff8e1;
+    color: #6d4c41;
+}
+
+header {
+    background: linear-gradient(135deg, #f4b400, #ffcc80);
+    text-align: center;
+    padding: 30px;
+}
+
+.form-section {
+    max-width: 420px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+form input, form select, button {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background: #f4b400;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    text-align: center;
+    padding: 20px; /* Agregado para que el texto no toque los bordes */
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Un pequeño efecto visual */
+}
+
+.btn-estado {
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #d32f2f;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-estado:hover {
+    opacity: 0.9;
+}
+
+.btn-eliminar {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.btn-eliminar:hover {
+    background: #b71c1c;
+}

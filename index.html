@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario de Productos de Miel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍯 Inventario de Productos de <span class="abejas">Miel 🐝🐝</span></h1>
+    <p>Gestión artesanal de productos naturales</p>
+</header>
+
+<section class="form-section">
+    <h2>Agregar producto</h2>
+
+    <form id="formProducto">
+        <input type="text" name="nombre" placeholder="Nombre del producto" required>
+
+        <select name="categoria" required>
+            <option value="">Categoría</option>
+            <option>Miel Pura</option>
+            <option>Propóleo</option>
+            <option>Polen</option>
+            <option>Cera de Abeja</option>
+            <option>Cosmética Natural</option>
+        </select>
+
+        <input type="number" name="cantidad" placeholder="Cantidad" required>
+        <input type="number" name="precio" placeholder="Precio" required>
+
+        <button type="submit">Agregar 🍯</button>
+    </form>
+</section>
+
+<section class="productos" id="productos">
+    <!-- Aquí se mostrarán las tarjetas de los productos -->
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
